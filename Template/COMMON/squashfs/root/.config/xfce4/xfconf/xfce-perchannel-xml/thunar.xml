@@ -16,7 +16,7 @@
   <property name="misc-image-preview-mode" type="string" value="THUNAR_IMAGE_PREVIEW_MODE_EMBEDDED"/>
   <property name="last-image-preview-visible" type="bool" value="true"/>
   <property name="last-side-pane" type="string" value="ThunarShortcutsPane"/>
-  <property name="last-toolbar-items" type="string" value="menu:0,back:1,forward:1,open-parent:1,open-home:1,new-tab:1,new-window:0,toggle-split-view:1,undo:0,redo:0,zoom-out:0,zoom-in:0,zoom-reset:0,view-as-icons:0,view-as-detailed-list:0,view-as-compact-list:0,view-switcher:0,location-bar:1,reload:1,search:1,uca-action-1758701448276190-1:1"/>
+  <property name="last-toolbar-items" type="string" value="menu:0,back:1,forward:1,open-parent:1,open-home:1,new-tab:1,new-window:0,toggle-split-view:1,undo:0,redo:0,zoom-out:0,zoom-in:0,zoom-reset:0,view-as-icons:0,view-as-detailed-list:0,view-as-compact-list:0,view-switcher:0,location-bar:1,reload:1,search:1,uca-action-1391015829771111-1:1,uca-action-1388590880939619-1:1,uca-action-1388590880932619-1:0,uca-action-1391443434179984-1:0,uca-action-1391015829776666-1:0,uca-action-1674813525424609-4:0"/>
   <property name="last-details-view-column-widths" type="string" value="50,50,169,50,50,50,50,50,200,50,50,50,50,50"/>
   <property name="misc-recursive-permissions" type="string" value="THUNAR_RECURSIVE_PERMISSIONS_NEVER"/>
   <property name="misc-date-style" type="string" value="THUNAR_DATE_STYLE_LONG"/>
