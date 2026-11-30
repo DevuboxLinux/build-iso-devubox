@@ -24,7 +24,7 @@ station-uri='https://play.streamafrica.net/lofiradio'
 enabled=true
 
 [net/launchpad/plank/docks/dock1]
-dock-items=['hardinfo2.dockitem', 'clamtk.dockitem', 'kdiskmark.dockitem', 'qdirstat.dockitem', 'gparted.dockitem', 'QDiskInfo.dockitem', 'grsync.dockitem', 'driveutility.dockitem', 'ventoygui.dockitem', 'boot-repair.dockitem', 'pmagic_chntpw.dockitem', 'pmagic_winkey.dockitem', 'disk_erase.dockitem', 'Parted Magic Erase.dockitem', 'partedmagic-visparted.dockitem', 'partedmagic-clone.dockitem', 'pmagic_bootrepair.dockitem', 'partedmagic-rescue.dockitem', 'pmagic_ddrescue.dockitem', 'pmagic_clamscan.dockitem', 'pmagic_secureboot.dockitem', 'pmagic_drive_grader.dockitem', 'pmagic_clonezilla.dockitem', 'pmagic_passwd.dockitem', 'pmagic_tpm.dockitem', 'pmagic_bootmanager.dockitem']
+dock-items=['hardinfo2.dockitem', 'clamtk.dockitem', 'kdiskmark.dockitem', 'qdirstat.dockitem', 'gparted.dockitem', 'QDiskInfo.dockitem', 'grsync.dockitem', 'qphotorec.dockitem', 'driveutility.dockitem', 'ventoygui.dockitem', 'boot-repair.dockitem', 'pmagic_chntpw.dockitem', 'pmagic_winkey.dockitem', 'disk_erase.dockitem', 'Parted Magic Erase.dockitem', 'partedmagic-visparted.dockitem', 'partedmagic-clone.dockitem', 'pmagic_bootrepair.dockitem', 'partedmagic-rescue.dockitem', 'pmagic_ddrescue.dockitem', 'pmagic_clamscan.dockitem', 'pmagic_secureboot.dockitem', 'pmagic_drive_grader.dockitem', 'pmagic_clonezilla.dockitem', 'pmagic_passwd.dockitem', 'pmagic_tpm.dockitem', 'pmagic_bootmanager.dockitem']
 gap-size=0
 hide-delay=250
 icon-size=22
