@@ -48,7 +48,7 @@ UNSIGNED=""
 LIVE_USER="demo"
 LOCALE="en_US.UTF-8"
 MIRROR="us"
-NEW_HOSTNAME="Devubox-PC"
+NEW_HOSTNAME="devubox1"
 TIME_ZONE="America/New_York"
 
 X_TERM_EMULATOR="/usr/bin/xfce4-terminal.wrapper"
