@@ -23,7 +23,7 @@ jobs:
             syslinux-utils cpio \
             grub2-common grub-pc-bin grub-efi-amd64-bin \
             mtools dosfstools rsync gnupg sudo ca-certificates \
-            pigz xz-utils lz4 zstd bc binutils procps git
+            pigz xz-utils lz4 zstd bc binutils procps git isolinux 
 
           wget "https://pkgmaster.devuan.org/devuan/pool/main/d/debootstrap/debootstrap_1.0.141devuan1_all.deb"
           wget "https://pkgmaster.devuan.org/devuan/pool/main/d/devuan-keyring/devuan-keyring_2025.08.09_all.deb"
@@ -115,44 +115,6 @@ jobs:
         run: |
           sudo rm -rf /mnt/build-iso-devubox
           sudo git clone https://github.com/DevuboxLinux/build-iso-devubox /mnt/build-iso-devubox
-
-      - name: Patch debootstrap environment handling
-        shell: bash
-        run: |
-          sudo python3 - <<'PY'
-          from pathlib import Path
-      
-          path = Path("/mnt/build-iso-devubox/build-iso")
-          text = path.read_text()
-      
-          old = 'local debian_frontend_env=""'
-          if old not in text:
-              raise SystemExit("Target code was not found; refusing to patch")
-      
-          text = text.replace(
-              'local debian_frontend_env=""',
-              'local -a debootstrap_env=()',
-              1
-          )
-          text = text.replace(
-              'debian_frontend_env="DEBIAN_FRONTEND=noninteractive"',
-              'debootstrap_env=(env DEBIAN_FRONTEND=noninteractive)',
-              1
-          )
-          text = text.replace(
-              '$SUDO $debian_frontend_env ',
-              '$SUDO "${debootstrap_env[@]}" ',
-          )
-      
-          path.write_text(text)
-          PY
-      
-          sudo chmod +x /mnt/build-iso-devubox/build-iso
-      
-      - name: Verify patched build script
-        run: |
-          grep -n -A8 -B3 'debootstrap_env' \
-            /mnt/build-iso-devubox/build-iso
       
       - name: Start build Devubox-MX
         env:
