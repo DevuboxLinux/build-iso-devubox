@@ -7,7 +7,7 @@
 # which has the highest
 #----------------------------------------------------------------------
 
-DEFAULTDESKTOP="Standard-AHS_sysvinit"
+DEFAULTDESKTOP="Standard-AHS"
 DISTRO_VERSION="${RELEASEVERSION}_$DEFAULTDESKTOP$ALPHABETARCVERSION"
 
 # kernel
