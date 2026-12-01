@@ -39,7 +39,7 @@ aspell-en
 asunder
 at
 atool
-atop
+attr
 audacious
 audacity
 audio-recorder
@@ -47,6 +47,7 @@ autokey-gtk
 autotalent
 avahi-discover
 avahi-ui-utils
+avahi-utils
 avldrums.lv2
 baobab
 bar
@@ -69,8 +70,7 @@ bluez
 bluez-cups
 bluez-test-tools
 bluez-tools
-bmon
-bombadillo
+bolt
 bonnie++
 bookletimposer
 boot-info
@@ -78,6 +78,7 @@ boot-repair
 boot-sav
 boot-sav-extra
 borgbackup
+brightness-udev
 brltty
 bsd-mailx
 btop
@@ -156,6 +157,7 @@ connectagram
 converseen
 convertall
 cowsay
+cpuid
 cpuidtool
 cpulimit
 cpupower-gui
@@ -196,6 +198,7 @@ d-feet
 dgedit
 dh-python
 di
+diffstat
 diffuse
 digitemp
 din
@@ -254,6 +257,7 @@ ext4magic
 extremetuxracer
 f3
 faketime
+falkon
 fancontrol
 fastboot
 fatresize
@@ -346,6 +350,7 @@ fonts-sil-charis
 fonts-sil-doulos
 fonts-sil-gentium
 fonts-sil-gentium-basic
+fonts-symbola
 fonts-tomsontalks
 fonts-tuffy
 fonts-ubuntu-console
@@ -357,6 +362,7 @@ fonts-wqy-zenhei
 font-viewer
 foomatic-db-engine
 foremost
+four-in-a-row
 fping
 freeaptx-utils
 freecad
@@ -385,6 +391,7 @@ geany-plugin-overview
 geany-plugins
 geany-plugin-webhelper
 geoip-bin
+geoip-database
 gexec
 gftp
 gftp-text
@@ -395,6 +402,8 @@ gimagereader-qt5
 gimp
 gimp-data-extras
 gimp-texturize
+gir1.2-spiceclientglib-2.0
+gir1.2-spiceclientgtk-3.0
 git
 gitg
 gkbd-capplet
@@ -443,11 +452,13 @@ gnome-usage
 gnome-weather
 gnumeric
 gnupg-agent
+gnupg-utils
 gobby
 gobi-loader
 godot3
 go-l2tp
 goldendict
+goldendict-ng
 goobox
 goodvibes
 goverlay
@@ -504,6 +515,7 @@ hexchat-plugins
 hexchat-python3
 hexter
 hfsplus
+hfsprogs
 hicolor-icon-theme
 highlight
 homebank
@@ -520,6 +532,7 @@ hydrogen-drumkits
 hydrogen-drumkits-effects
 hyperv-daemons
 hypnotix
+i2c-tools
 iagno
 iamerican
 ibritish
@@ -530,6 +543,7 @@ icoutils
 idjc
 idle3-tools
 iftop
+iio-sensor-proxy
 indicator-keylock
 inkscape
 inkscape-open-symbols
@@ -618,6 +632,11 @@ libreoffice-writer
 libsox-fmt-all
 libterm-readline-gnu-perl
 libvirglrenderer1
+libvirt-daemon-driver-interface
+libvirt-daemon-driver-storage-disk
+libvirt-daemon-lock
+libvirt-daemon-plugin-lockd
+libvirt-daemon-system
 libxfce4ui-utils
 liferea
 lightdm
@@ -664,6 +683,7 @@ mediainfo-gui
 media-player-info
 meld
 melt
+memtester
 menulibre
 mesa-vulkan-drivers
 metadata-cleaner
@@ -679,6 +699,7 @@ minisat
 minitube
 mixxx
 mkvtoolnix-gui
+mmc-utils
 moc
 modem-manager-gui
 moreutils
@@ -754,6 +775,7 @@ network-manager-strongswan
 newsboat
 nfacct
 nitrogen
+nmap
 nmon
 nnn
 node-clipboard
@@ -761,6 +783,8 @@ node-prismjs
 nomacs
 numlockx
 nvidia-detect
+nvme-cli
+oathtool
 obapps
 obconf
 obkey
@@ -793,6 +817,7 @@ osmo
 osspd
 os-uninstaller
 otpclient
+ovmf
 packagekit-command-not-found
 pacpl
 pacstall
@@ -805,7 +830,9 @@ papirus-mxblue
 par2
 parallel
 partclone
+partedmagic-tools
 partimage
+pass
 pass-otp
 pastebinit
 pavucontrol
@@ -866,12 +893,14 @@ pulseaudio-utils
 pulsemixer
 puredata
 putty
+pwgen
 pyqt5-dev-tools
 pyqt6-dev-tools
 python3-all
 python3-defer
 python3-enchant
 python3-legacy-cgi
+python3-reportlab
 python3-xdg
 python-apt-common-devuan
 python-is-python3
@@ -882,7 +911,12 @@ qashctl
 qasmixer
 qbittorrent
 qdirstat
+qdiskinfo
+qemu-block-extra
 qemu-guest-agent
+qemu-system-gui
+qemu-system-modules-opengl
+qemu-system-modules-spice
 qemu-system-x86
 qemu-utils
 qgit
@@ -929,6 +963,7 @@ rawtherapee
 raysession
 rclone
 rclone-browser
+rdate
 rdesktop
 rdfind
 rdiff-backup
@@ -940,6 +975,7 @@ remind
 remmina
 remmina-plugin-exec
 remmina-plugin-rdp
+remmina-plugin-secret
 remmina-plugin-spice
 remmina-plugin-vnc
 rename
@@ -947,6 +983,7 @@ renameutils
 rescuezilla
 rev-plugins
 rhash
+ripgrep
 riseup-vpn
 ristretto
 rkhunter
@@ -979,6 +1016,7 @@ scribus
 scrounge-ntfs
 seahorse
 secure-delete
+sedutil
 selinux-policy-default
 sendemail
 setbfree
@@ -1015,6 +1053,8 @@ swell-foop
 swh-lv2
 swh-plugins
 switcheroo-control
+swtpm
+swtpm-tools
 synapse
 synaptic
 syncthing-gtk
@@ -1022,6 +1062,7 @@ synthv1
 synthv1-lv2
 sysbench
 sysfsutils
+sysstat
 system-config-printer
 system-config-printer-udev
 system-monitoring-center
@@ -1053,6 +1094,7 @@ thunar-volman
 thunderbird
 tig
 tigervnc-viewer
+time
 timeshift
 tin
 tint2
@@ -1065,12 +1107,14 @@ touche
 touchegg
 touchpad-indicator
 toybox
+tpm2-tools
 transmission-cli
 transmission-common
 transmission-qt
 transmission-remote-gtk
 transume
 trash-cli
+tree
 ttf-bitstream-vera
 ttf-mscorefonts-installer
 ttf-xfree86-nonfree
@@ -1115,6 +1159,7 @@ vlc-plugin-pipewire
 vlc-plugin-svg
 vmfs-tools
 vmpk
+vnstat
 vokoscreen-ng
 volumeicon-alsa
 vpx-tools
@@ -1127,6 +1172,7 @@ webcamoid
 webp
 webp-pixbuf-loader
 wget2
+whiptail
 whysynth
 wimtools
 winbind
