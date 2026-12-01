@@ -1,3 +1,4 @@
+# Debian/Devuan Backports Repo
 Package: *
 Pin: release a=stable-backports
 Pin-Priority: 510
@@ -29,3 +30,8 @@ Pin-Priority: 510
 Package: *
 Pin: release a=excalibur-backports
 Pin-Priority: 510
+
+# MX Linux Testrepo
+# Package: *
+# Pin: release a=mx
+# Pin-Priority: 510
